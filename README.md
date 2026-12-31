@@ -1,5 +1,11 @@
 # Linked Markdown Python
 
+> [!IMPORTANT]
+> Development moved to
+> [`python/` in wazootech/linked-markdown](https://github.com/wazootech/linked-markdown/tree/main/python).
+> Open issues and pull requests there. This repository only publishes the PyPI
+> package until [that moves too](https://github.com/wazootech/linked-markdown/issues/38).
+
 [![PyPI version](https://badge.fury.io/py/linked-markdown.svg)](https://pypi.org/project/linked-markdown/)
 [![CI](https://github.com/wazootech/linked-markdown-py/actions/workflows/ci.yml/badge.svg)](https://github.com/wazootech/linked-markdown-py/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
